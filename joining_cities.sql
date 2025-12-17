@@ -16,3 +16,8 @@ INNER JOIN countries AS c2
     ON c1.country_code = c2.code -- 'ON' is required to match the two table keys
   ##'ON' is required to match the two table keys
 ORDER BY code DESC;
+
+
+## SQL Lessons Learned
+* **Joins:** I learned that `INNER JOIN` only returns rows where there is a match in both tables.
+* **Syntax:** Always remember to use the `ON` keyword to link the primary and foreign keys.
